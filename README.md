@@ -30,6 +30,15 @@ Python_Quiz_Application/
 ├── main.py
 └── README.md
 
+## Screenshots
+### 1. Welcome Screen
+![Welcome Screen](Screenshots/welcome_Screen.png)
+### 2. Quiz Screen
+![Quiz Screen](Screenshots/Quiz_Screen.png)
+### 3. Incorrect Answer Feedback
+![Incorrect Answer](Screenshots/Incorrect_Answer_Feedback.png)
+### 4. Result Screen
+![Result Screen](Screenshots/Result_Screen.png)
 
 ## Project Purpose
 This project was developed to practice Python programming concepts and build an interactive desktop application using Tkinter.
