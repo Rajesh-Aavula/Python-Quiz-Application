@@ -26,7 +26,7 @@ An interactive Python quiz application built using Python and Tkinter. It allows
 4. Run the following command:
 
 ## Project Structure
-Python_Quiz_Application/
+Python_Quiz_Application
 ├── main.py
 └── README.md
 
